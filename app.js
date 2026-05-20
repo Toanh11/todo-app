@@ -23,3 +23,8 @@ addBtn.addEventListener('click', addTask);
 taskInput.addEventListener('keypress', function(e) {
     if (e.key === 'Enter') addTask();
 });
+taskList.addEventListener('click', function(e) {
+    if (e.target.classList.contains('delete-btn')) {
+        e.target.parentElement.remove();
+    }
+});
